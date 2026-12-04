@@ -23,7 +23,7 @@ export const CONTACT_EMAIL = "aberobison@gmail.com";
 
 /** One-sentence value proposition — the hero lead paragraph. */
 export const VALUE_PROP =
-  "Applied AI engineer with deep finance roots — I design and ship agentic, judge-gated, cost-aware systems, grounded in real financial work.";
+  "I build the systems that let people and coding agents ship reliably: gated pipelines, independent review, evaluation. Ex-Google Treasury.";
 
 /** Short location / availability line. */
 export const LOCATION = "Bay Area · open to remote and relocation";
