@@ -1,6 +1,6 @@
 ---
 title: "Skill Mesh v3"
-blurb: "46 agent skills for Claude Code, with 44 also packaged for OpenAI Codex: shared workflows for planning, building, independent review, and shipping."
+blurb: "47 agent skills for Claude Code, with 45 also packaged for OpenAI Codex: shared workflows for planning, building, independent review, and shipping."
 tech: ["Claude Code", "OpenAI Codex", "PowerShell", "Python"]
 repo: "https://github.com/aberson/skill-mesh"
 order: 3
@@ -10,7 +10,7 @@ featured: true
 **[Skill Mesh v3.0.2 is released](https://github.com/aberson/skill-mesh/releases/tag/v3.0.2).**
 [Install the release](https://github.com/aberson/skill-mesh#install-or-upgrade),
 browse the [complete skill reference](https://github.com/aberson/skill-mesh/blob/main/documentation/skill-reference.md),
-or explore [all 46 workflow diagrams](https://github.com/aberson/skill-mesh/tree/main/docs/workflows).
+or explore [all 47 workflow diagrams](https://github.com/aberson/skill-mesh/tree/main/docs/workflows).
 
 ## Problem
 
@@ -54,7 +54,7 @@ hookups remain deferred.
 
 ## Outcome
 
-The catalog now holds **46 Claude skills, 44 of them also packaged for Codex**. Version 3
+The catalog now holds **47 Claude skills, 45 of them also packaged for Codex**. Version 3
 retired, folded or moved eleven little-used skills, rebuilt the project-status skill
 around verified facts, a routed board and lanes, and made reviews fail only on real
 defects instead of style notes. Tests are now sized to the change: the one full
@@ -64,7 +64,7 @@ byte for byte against the published archive, after the check was shown to catch 
 planted defect.
 
 GitHub Copilot is no longer supported; its old profile is removed in v4. The release
-includes a complete skill reference and 46 source-linked workflow diagrams.
+includes a complete skill reference and 47 source-linked workflow diagrams.
 Qualification is scoped: it does not claim every workflow was live-tested on every
 host. Lesson harvesting remains preview-only, and the
 [release notes](https://github.com/aberson/skill-mesh/releases/tag/v3.0.2) record
