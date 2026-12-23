@@ -82,33 +82,6 @@
       }
     },
     {
-      "slug": "applied_learning",
-      "name": "applied_learning",
-      "group": "professional",
-      "tag": "Learning",
-      "blurb": "Each topic folder is a hands-on learning ramp of runnable notebooks: 70% hands-on, 20% mentoring, 10% coursework.",
-      "card": null,
-      "proofs": [
-        "70/20/10 split made physical -- every topic folder carries the same hands-on/mentoring/coursework shape",
-        "Notebooks are committed already-run -- graphics and output are visible with zero setup"
-      ],
-      "relates": [
-        {
-          "slug": "b2_project_goblin",
-          "clause": "a valid goblin suggest target for ranked next-learning-step atoms"
-        }
-      ],
-      "try_it": "code topics/diffusion-models/70-handson/notebooks/03-ddpm-mnist.ipynb",
-      "repo_url": "https://github.com/aberson/applied_learning.git",
-      "live_url": null,
-      "contribution": null,
-      "stats": {
-        "gap": "4/5 built",
-        "tests": 0,
-        "last_commit_days": 74
-      }
-    },
-    {
       "slug": "b2_project_goblin",
       "name": "b2_project_goblin",
       "group": "tools",
@@ -120,12 +93,7 @@
         "Read-global / write-local -- reads workspace memory and project docs, writes only its own brain/ store",
         "No vector store -- curated markdown + grep beats embeddings for a small single-author corpus"
       ],
-      "relates": [
-        {
-          "slug": "applied_learning",
-          "clause": "applied_learning is a valid goblin suggest target for ranked next-learning-step atoms"
-        }
-      ],
+      "relates": [],
       "try_it": "uv run goblin suggest toybox",
       "repo_url": null,
       "live_url": null,
@@ -134,29 +102,6 @@
         "gap": "24/34 built",
         "tests": 525,
         "last_commit_days": 30
-      }
-    },
-    {
-      "slug": "brickomancer",
-      "name": "brickomancer",
-      "group": "fun",
-      "tag": "Fabrication",
-      "blurb": "LEGO build suggestions from a photo or a text prompt, with 3D previews, parts lists, and a printable instruction book.",
-      "card": null,
-      "proofs": [
-        "Connectivity-graph packing makes structural weakness visible before a brick is placed",
-        "Image and text inputs meet at one Shaper seam, so the 3D front-end swaps without touching the packer",
-        "Ephemeral per-request sessions -- no database, ready for a future job-history layer"
-      ],
-      "relates": [],
-      "try_it": "uv run uvicorn --app-dir src brickomancer.main:app",
-      "repo_url": "https://github.com/aberson/brickomancer.git",
-      "live_url": null,
-      "contribution": null,
-      "stats": {
-        "gap": "0/17 built",
-        "tests": 113,
-        "last_commit_days": 49
       }
     },
     {
@@ -203,29 +148,6 @@
         "gap": "13/17 built",
         "tests": 352,
         "last_commit_days": 30
-      }
-    },
-    {
-      "slug": "coding_without_pants",
-      "name": "coding_without_pants",
-      "group": "fun",
-      "tag": "Playful",
-      "blurb": "A tiny cwp CLI that runs a YouTube channel's episode lifecycle plus the Pantsless Build loop: kid's voice to a kid-usable AI-built toy.",
-      "card": null,
-      "proofs": [
-        "Folder-as-id, derived index -- the episode list is scanned fresh every run, drift is structurally impossible",
-        "One-shot generation made dependable -- a calibrated verifier gates every generated toy before it ships",
-        "AI is an assistant, never a dependency -- every claude/whisper path degrades gracefully"
-      ],
-      "relates": [],
-      "try_it": "uv run cwp seed",
-      "repo_url": "https://github.com/aberson/coding_without_pants.git",
-      "live_url": null,
-      "contribution": null,
-      "stats": {
-        "gap": "11/14 built",
-        "tests": 291,
-        "last_commit_days": 99
       }
     },
     {
@@ -466,28 +388,6 @@
       }
     },
     {
-      "slug": "shake_spear",
-      "name": "shake_spear",
-      "group": "fun",
-      "tag": "Storytelling",
-      "blurb": "A markdown-first creative-writing workshop: shared AI prompt skills and a stdlib-only ss CLI that scaffolds standalone story projects.",
-      "card": null,
-      "proofs": [
-        "The AI coaches, it does not write the prose",
-        "Every story project is a standalone, self-contained folder"
-      ],
-      "relates": [],
-      "try_it": "uv run ss status example_kids_story",
-      "repo_url": "https://github.com/aberson/shake_spear.git",
-      "live_url": null,
-      "contribution": null,
-      "stats": {
-        "gap": "14/15 built",
-        "tests": 218,
-        "last_commit_days": 113
-      }
-    },
-    {
       "slug": "skill-mesh",
       "name": "skill-mesh",
       "group": "flagship",
@@ -636,28 +536,6 @@
         "gap": "0/110 built",
         "tests": 2411,
         "last_commit_days": 50
-      }
-    },
-    {
-      "slug": "walkies",
-      "name": "walkies",
-      "group": "fun",
-      "tag": "Wellbeing",
-      "blurb": "Turns live NWS weather, air quality, and estimated pavement temperature into one green/yellow/red 'can I walk my dog now?' verdict.",
-      "card": null,
-      "proofs": [
-        "The verdict is the most restrictive of five independent signals -- a pleasant temperature never hides a hazardous air-quality reading",
-        "Pavement burn estimate is always paired with the 7-second back-of-hand test"
-      ],
-      "relates": [],
-      "try_it": "npm run smoke",
-      "repo_url": "https://github.com/aberson/walkies.git",
-      "live_url": null,
-      "contribution": null,
-      "stats": {
-        "gap": "8/11 built",
-        "tests": 0,
-        "last_commit_days": 115
       }
     },
     {

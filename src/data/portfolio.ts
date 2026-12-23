@@ -111,8 +111,8 @@ export const EXPECTED_GROUP_COUNTS: Record<Group, number> = {
   flagship: 5,
   utility: 8,
   tools: 4,
-  fun: 6,
-  professional: 2,
+  fun: 2,
+  professional: 1,
   "third-party": 2,
 };
 
