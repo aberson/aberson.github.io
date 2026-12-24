@@ -8,10 +8,14 @@ Most recent role: Applied AI Scientist (contract), FEV Analytics, April to July 
 
 - [Skill Mesh](https://github.com/aberson/skill-mesh): agent skills that take a project from plan to build to review to ship on Claude Code and OpenAI Codex. Latest release v3.0.4. Evidence: the full release test run went from about 3 h 46 min to about 1 h 05 min in v3 ([case study](https://aberson.github.io/work/skill-mesh/), [release](https://github.com/aberson/skill-mesh/releases/tag/v3.0.4)).
 - [Alpha4Gate](https://github.com/aberson/Alpha4Gate): a StarCraft II bot combining rules, reinforcement learning and a language-model advisor, with dated evaluation runs in the repository ([case study](https://aberson.github.io/work/alpha4gate/)).
-- [np-finance](https://github.com/aberson/np-finance): a finance toolkit for non-profit organizations (budgets, reimbursements, reports on Google Sheets), in use by a real organization ([case study](https://aberson.github.io/work/np-finance/)).
+- [np-finance](https://github.com/aberson/np-finance): a finance toolkit for non-profit organizations (budgets, reimbursements, reports on Google Sheets), in use by a real organization.
+- say-no-more: a game being built now with the same setup. Its repository is private until it is closer to release.
+
+## Also public
+
 - [Passing Notes](https://github.com/aberson/passing-notes): notes and wake-ups between agent sessions, kept outside the repository.
-- [measure-twice](https://github.com/aberson/measure-twice): local benchmarking of models across task suites, keeping prompts, responses and scoring evidence ([case study](https://aberson.github.io/work/measure-twice/)).
-- [always-best-estimates](https://github.com/aberson/always-best-estimates): a local portfolio-forecasting engine ([case study](https://aberson.github.io/work/always-best-estimates/)).
+- [measure-twice](https://github.com/aberson/measure-twice): local benchmarking of models across task suites, keeping prompts, responses and scoring evidence.
+- [always-best-estimates](https://github.com/aberson/always-best-estimates): a local portfolio-forecasting engine.
 
 ## How I work with agents
 
