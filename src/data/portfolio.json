@@ -19,8 +19,8 @@
       "name": "Alpha4Gate",
       "group": "flagship",
       "tag": "Autonomy",
-      "blurb": "A StarCraft II Protoss bot that writes and validates its own code fixes to raise its win rate, streamed live on a React dashboard.",
-      "card": "Alpha4Gate plays StarCraft II against the game's built-in AI and its own earlier versions as a rule-based Protoss bot (with an optional PPO policy) and a Claude advisor riding shotgun, then closes the loop on itself: it drafts, tests, and validates its own code fixes to raise its own win rate. A themed two-pane self-play viewer streams two bot generations battling live; a 7-tab React dashboard shows the same game over the network. A second player, Jev, tests whether a hosted decision model can make strategic calls fast enough for a live match while its local decision graph issues every command.",
+      "blurb": "A StarCraft II Protoss bot with a lab around it: unattended loops propose code fixes, test them in games against earlier versions, and keep or revert them, shown live on a React dashboard.",
+      "card": "Alpha4Gate plays StarCraft II against the game's built-in AI and its own earlier versions as a rule-based Protoss bot (with an optional PPO policy) and a Claude advisor riding shotgun, then closes the loop on itself: it drafts and tests its own code fixes in games against earlier versions and keeps or reverts each one. Every run is recorded so the loop's effect can be audited; the repository's status section reports what the measurements show so far. A themed two-pane self-play viewer streams two bot generations battling live; a 7-tab React dashboard shows the same game over the network. A second player, Jev, tests whether a hosted decision model can make strategic calls fast enough for a live match while its local decision graph issues every command.",
       "repo_url": "https://github.com/aberson/Alpha4Gate",
       "live_url": null,
       "contribution": null
