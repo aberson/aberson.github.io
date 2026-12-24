@@ -7,7 +7,7 @@ order: 3
 featured: true
 ---
 
-**[Skill Mesh v3.0.2 is released](https://github.com/aberson/skill-mesh/releases/tag/v3.0.2).**
+**[Skill Mesh v3.0.4 is the current release](https://github.com/aberson/skill-mesh/releases/tag/v3.0.4).**
 [Install the release](https://github.com/aberson/skill-mesh#install-or-upgrade),
 browse the [complete skill reference](https://github.com/aberson/skill-mesh/blob/main/documentation/skill-reference.md),
 or explore [all 47 workflow diagrams](https://github.com/aberson/skill-mesh/tree/main/docs/workflows).
@@ -67,7 +67,7 @@ GitHub Copilot is no longer supported; its old profile is removed in v4. The rel
 includes a complete skill reference and 47 source-linked workflow diagrams.
 Qualification is scoped: it does not claim every workflow was live-tested on every
 host. Lesson harvesting remains preview-only, and the
-[release notes](https://github.com/aberson/skill-mesh/releases/tag/v3.0.2) record
+[v3.0.2 release notes](https://github.com/aberson/skill-mesh/releases/tag/v3.0.2) record
 the checks that ran and installation limits.
 
 The practical result is a versioned toolkit with inspectable workflows, documented
