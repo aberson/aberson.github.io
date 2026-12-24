@@ -1,22 +1,32 @@
-# Dependabot keeps two ecosystems current with weekly PRs:
+# Dependabot keeps two ecosystems current with one grouped PR a month each:
 #   - npm: the site's Astro/Tailwind toolchain (package.json / package-lock.json)
 #   - github-actions: the action versions pinned in .github/workflows/deploy.yml
+# Grouping keeps the open pull-request list short; security updates still arrive
+# on their own as soon as they exist.
 # Docs: https://docs.github.com/code-security/dependabot/dependabot-version-updates
 version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
+      interval: "monthly"
+    open-pull-requests-limit: 2
+    groups:
+      npm:
+        patterns:
+          - "*"
     labels:
       - "dependencies"
 
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
+      interval: "monthly"
+    open-pull-requests-limit: 2
+    groups:
+      actions:
+        patterns:
+          - "*"
     labels:
       - "dependencies"
       - "github-actions"

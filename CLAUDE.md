@@ -21,7 +21,7 @@ self-contained in `brand/`. Full plan, including the Work-section refresh featur
 | Content | Work section from `src/data/portfolio.json` (hand-kept list, Zod-validated); flagship case studies as Markdown in `src/content/projects/` |
 | Hosting | GitHub Pages — user site, repo `aberson.github.io` |
 | Deploy | GitHub Actions (hand-written build gates → `upload-pages-artifact` → `deploy-pages`) |
-| Deps | Dependabot (npm + github-actions, weekly) |
+| Deps | Dependabot (npm + github-actions, one grouped PR a month each) |
 
 ## Key commands
 
