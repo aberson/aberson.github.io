@@ -25,6 +25,10 @@ export const CONTACT_EMAIL = "aberobison@gmail.com";
 export const VALUE_PROP =
   "I build the systems that let people and coding agents ship reliably: gated pipelines, independent review, evaluation. Ex-Google Treasury.";
 
+/** Role headline — the same words as the GitHub profile and the resume. */
+export const ROLE_HEADLINE =
+  "AI enablement and agent tooling engineer with quantitative finance depth";
+
 /** Short location / availability line. */
 export const LOCATION = "Bay Area · open to remote and relocation";
 

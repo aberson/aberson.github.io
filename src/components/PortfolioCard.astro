@@ -1,13 +1,12 @@
 ---
-// PortfolioCard — one Work-section project tile, fed by a `portfolio.json` row
-// (NOT the content collection). Two variants share one component:
+// PortfolioCard — one Work-section project tile, fed by a row of the hand-kept
+// `portfolio.json` (NOT the content collection). Two variants share one component:
 //   - "flagship": the hero cards. Body is the long `card` paragraph (falls back to
 //     `blurb` if a flagship somehow lacks one) and, for the two featured flagships
 //     with a case study, a "Read case study →" link.
 //   - "compact": the Fun / Professional grids. Body is the one-line `blurb`.
 // A category `tag` chip leads the card; outward links (Code → repo, Live → demo)
-// sit at the bottom. When `repo_url` is null (a private repo the exporter refused
-// to link), NO Code link renders — the name stays present but linkless, matching
+// sit at the bottom. When `repo_url` is null (a private repo), NO Code link renders — the name stays present but linkless, matching
 // the utility table's linkless-name rule. All colours/spacing/type resolve from
 // the brand semantic tokens, so it reads intentionally in BOTH light and dark.
 import type { PortfolioProject } from "../data/portfolio.ts";
@@ -172,6 +171,10 @@ const repoHref = repo_url ? repo_url.replace(/\.git$/, "") : undefined;
   }
   details p {
     margin-top: var(--space-3) !important;
+  }
+  /* A flagship with no picture (a private project) spans the full width. */
+  .portfolio-card.portfolio-card--flagship:not(:has(.project-visual)) {
+    grid-template-columns: minmax(0, 1fr);
   }
   @media (max-width: 760px) {
     .portfolio-card.portfolio-card--flagship {

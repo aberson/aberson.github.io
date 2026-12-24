@@ -15,7 +15,7 @@ A single-page **hub** (`/`) — hero, a five-group **Work section**, "how it all
 together", about, resume, contact — plus per-project **case-study pages**
 (`/work/<slug>/`) for featured projects. The Work section (Flagship cards, a Utility
 table, Fun + Professional card grids, a Third-party table) is generated from
-`src/data/portfolio.json`, exported by the **dev-observatory** control plane; flagship
+`src/data/portfolio.json`, a hand-kept list; flagship
 case studies are Markdown under `src/content/projects/`. Site identity lives in one
 `src/consts.ts`. Visual identity is the site's own **cream/gold** brand tokens with auto
 light/dark (`prefers-color-scheme`). No backend, no database, no accounts.
@@ -26,7 +26,7 @@ light/dark (`prefers-color-scheme`). No backend, no database, no accounts.
 | ------------- | -------------------------------------------------------------------- |
 | Generator     | Astro (TypeScript) + Content Collections (Zod-typed frontmatter)     |
 | Styling       | Tailwind v4 (`@tailwindcss/vite`) + vendored brand tokens            |
-| Content       | Work section from `src/data/portfolio.json` (dev-observatory export, Zod §5d); case studies in `src/content/projects/` |
+| Content       | Work section from `src/data/portfolio.json` (hand-kept list, Zod-validated); case studies in `src/content/projects/` |
 | Hosting       | GitHub Pages — user site, repo `aberson.github.io`                   |
 | Deploy        | GitHub Actions (build gates → `upload-pages-artifact` → `deploy-pages`) |
 | Quality gates | CI (deploy): `astro check` · Prettier · a no-`TODO` gate · linkinator. Local-only: axe-core a11y (`npm run check:a11y`) |
@@ -73,7 +73,7 @@ scripts/                      # sync-brand.ps1, a11y-check.mjs
 public/                       # resume.pdf, favicon
 src/
   pages/                      # index.astro (hub), work/[slug].astro (case studies)
-  data/                       # portfolio.ts (Zod §5d gate) + portfolio.json (observatory export)
+  data/                       # portfolio.ts (Zod validation) + portfolio.json (hand-kept list)
   content/projects/           # markdown case-study bodies (flagship projects)
   layouts/ components/        # BaseLayout + section components (WorkSection, PortfolioCard, …)
   assets/                     # vendored cream/gold brand tokens

@@ -1,0 +1,48 @@
+---
+// 404 — GitHub Pages serves dist/404.html for any unknown path. Kept short: say
+// the page is missing and offer the two useful ways back.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { ANCHORS, SITE_NAME } from "../consts";
+
+const home = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title={`Page not found — ${SITE_NAME}`}
+  description="This page does not exist."
+>
+  <main id="main" class="not-found">
+    <h1>Page not found</h1>
+    <p>
+      There is nothing at this address. The project list and contact details are
+      on the home page.
+    </p>
+    <p class="not-found__links">
+      <a href={home}>Home</a>
+      <a href={`${home}#${ANCHORS.work}`}>Work</a>
+      <a href={`${home}#${ANCHORS.contact}`}>Contact</a>
+    </p>
+  </main>
+</BaseLayout>
+
+<style>
+  .not-found {
+    max-width: 48rem;
+    margin-inline: auto;
+    padding: var(--space-9) var(--space-4);
+    color: var(--color-semantic-text);
+  }
+  .not-found h1 {
+    margin: 0 0 var(--space-4);
+    font-family: var(--font-heading);
+    font-size: var(--type-scale-step-3);
+  }
+  .not-found__links {
+    display: flex;
+    gap: var(--space-5);
+  }
+  .not-found__links a {
+    color: var(--color-semantic-accent);
+    font-weight: var(--type-weight-medium);
+  }
+</style>

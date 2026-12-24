@@ -29,52 +29,29 @@ ships. Fix the reported problem and push again.
 
 ---
 
-## The Work section is observatory-fed
+## The Work section is a hand-kept list
 
 The **Work** section (Flagship cards, the Utility and Third-party tables, and the
-Fun/Professional card grids) is generated from `src/data/portfolio.json` — a file
-**exported by the dev-observatory control plane**, not hand-authored here.
-dev-observatory is the single place a project's blurb, card paragraph, tag, group,
-and repo/live links are edited, so the site and the control plane can't drift apart.
+Tools/Fun/Professional card grids) is generated from `src/data/portfolio.json`. Since
+2026-12-23 this file is **edited by hand** (it used to be a dev-observatory export).
+Do not run `observatory export --portfolio` over it: that would overwrite the list.
 
-**To change a project's card, table row, blurb, tag, group, or links, do NOT edit
-`src/data/portfolio.json` by hand** — it opens with a `do-not-hand-edit` marker and
-is Prettier-ignored. Instead:
+To change a project's card, table row, blurb, tag, group, or links, edit its row in
+`src/data/portfolio.json`. Every row has the same fields; write `null` for a field
+that does not apply (a private project has `"repo_url": null` and shows no Code link).
 
-1. Edit the project's `[project.portfolio]` block in the observatory registry
-   (`dev/.claude/observatory/registry.toml`) — or draft one with `/build-observer <slug>`.
-2. Regenerate the export:
-
-   ```powershell
-   uv run --project dev-observatory observatory export --portfolio
-   ```
-
-   It writes `aberson.github.io/src/data/portfolio.json` (owned-gated on this repo).
-
-3. Review the diff (`git diff src/data/portfolio.json`), then commit and push it with
-   the rest of the change.
-
-The build **Zod-validates** the JSON against the §5d contract in `src/data/portfolio.ts`
-and **fails loudly** on any drift, so a stale or malformed export turns the deploy red
-instead of shipping a broken card. A build-time count-pin also fails if a group's project
-count changes — when you intentionally add or remove a display project, update
-`EXPECTED_GROUP_COUNTS` in `src/data/portfolio.ts` in the same commit.
-
-Re-publishing the x-marks-the-spot **Live** link (its dossier at
-`https://aberson.github.io/x-marks-the-spot/`) is a separate one-liner documented in that
-repo's README (`pwsh -File scripts/publish-pages.ps1`).
-
-What still lives in this repo: the **flagship case-study bodies** (the long-form
-`/work/<slug>` prose) stay as markdown under `src/content/projects/` — see below.
-Only the card/table/one-liner _content_ moved to the observatory.
-
----
+The build **Zod-validates** the file in `src/data/portfolio.ts` and **fails loudly** on
+a malformed row. A count-pin also fails if a group's project count changes: when you
+add, remove or move a project, update `EXPECTED_GROUP_COUNTS` in
+`src/data/portfolio.ts` in the same commit. The order of the flagship cards is
+`FLAGSHIP_ORDER` in `src/components/WorkSection.astro`; keep it the same as the main
+projects on the GitHub profile.
 
 ## Add or edit a case-study body
 
 A flagship project's long-form case study (`/work/<slug>`) is one markdown file under
 `src/content/projects/`. **The filename is the slug** (`void-furnace.md` → slug
-`void-furnace`). Its card text on the home page comes from the observatory export (above);
+`void-furnace`). Its card text on the home page comes from `src/data/portfolio.json` (above);
 the markdown **body** is the case study. Create/edit the file and fill the frontmatter:
 
 ```markdown

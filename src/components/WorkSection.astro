@@ -1,12 +1,10 @@
 ---
-// WorkSection — the #work section body, restructured into the operator's five
-// groupings, every row/card fed from `src/data/portfolio.json` (the observatory
-// export) via `portfolio.ts`. Layout, top to bottom:
-//   1. Flagship   — full hero cards (the `card` paragraph); featured ones link a case study
-//   2. Utilities  — a Category | Name | Description table (13 rows)
-//   3. Fun        — a compact card grid
-//   4. Professional — a compact card grid, a separate headed section
-//   5. Third-party — a two-row Project | Description table, links to the UPSTREAM repos
+// WorkSection — the #work section body, every row/card fed from the hand-kept
+// `src/data/portfolio.json` via `portfolio.ts`. Layout, top to bottom:
+//   1. Flagship   — full hero cards; featured ones link a case study
+//   2. Utilities  — a Category | Name | Description table
+//   3. Tools, Fun, Professional — compact card grids
+//   4. Third-party — a Project | Description table, links to the UPSTREAM repos
 // The content collection is no longer read for cards — it survives ONLY to emit
 // the featured case-study routes (/work/<slug>) and their long-form bodies. This
 // section owns its <section> landmark (id + aria-labelledby + sticky-header scroll
@@ -39,15 +37,14 @@ const caseStudyHrefFor = (slug: string): string | undefined =>
   caseStudyById.get(normalizeSlug(slug));
 
 // --- Group data --------------------------------------------------------------
-// Flagship is the hero band, so its three cards follow the operator's curated
-// order (the two case-study projects first); any flagship not listed sorts last,
-// preserving export order, so adding one never drops it silently.
+// Flagship is the hero band, so its cards follow a curated order that matches
+// the GitHub profile's main projects; any flagship not listed sorts last, in file
+// order, so adding one never drops it silently.
 const FLAGSHIP_ORDER = [
+  "skill-mesh",
   "Alpha4Gate",
   "np-finance",
-  "skill-mesh",
-  "void_furnace",
-  "dev-observatory",
+  "say-no-more",
 ];
 const flagshipRank = (slug: string): number => {
   const i = FLAGSHIP_ORDER.indexOf(slug);
@@ -57,8 +54,7 @@ const flagship = byGroup("flagship").sort(
   (a, b) => flagshipRank(a.slug) - flagshipRank(b.slug),
 );
 
-// The remaining groups render in export order (alphabetical) — the observatory is
-// the single source of ordering truth, so the consumer stays dumb here.
+// The remaining groups render in the order the rows appear in portfolio.json.
 const utility = byGroup("utility");
 const tools = byGroup("tools");
 const fun = byGroup("fun");
@@ -157,7 +153,10 @@ const repoHref = (project: PortfolioProject): string | undefined =>
           {
             tools.map((project) => (
               <li>
-                <PortfolioCard project={project} />
+                <PortfolioCard
+                  project={project}
+                  caseStudyHref={caseStudyHrefFor(project.slug)}
+                />
               </li>
             ))
           }

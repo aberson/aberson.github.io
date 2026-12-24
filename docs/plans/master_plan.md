@@ -2,9 +2,8 @@
 
 ## 1. Source
 
-Reconciles the [original site plan](../archived-plans/plan.md) and
-[Work refresh](../archived-plans/documentation/portfolio-refresh-plan.md).
-Both originals retain operator work and are archived rather than marked completed.
+Reconciles the original site plan and the Work refresh plan. Both originals were
+removed from the public tree on 2026-12-23 and remain in Git history.
 
 ## 2. Vision
 
